@@ -1,0 +1,6 @@
+# Protect sensitive directories — deny direct access
+<IfModule mod_rewrite.c>
+  Options -Indexes
+</IfModule>
+Order deny,allow
+Deny from all
